@@ -24,8 +24,8 @@ importers:
         specifier: ^5.7.0
         version: 5.7.0(react@19.3.1)
       swiper:
-        specifier: ^12.2.0
-        version: 12.2.0
+        specifier: ^14.5.0
+        version: 14.5.0
     devDependencies:
       '@biomejs/biome':
         specifier: ^2.6.10
@@ -726,8 +726,8 @@ packages:
       babel-plugin-macros:
         optional: true
 
-  swiper@12.2.0:
-    resolution: {integrity: sha512-K8uXsBZU6ME97Ia3xbBge8IRCnR1lOmIILzvY/jGVic7dSTQ530s3uO8RvXbPUtkkXLWIwmZLRPbtDxRWVAFdg==}
+  swiper@14.5.0:
+    resolution: {integrity: sha512-d4fR/Dj27KfLksSpz9/Ji2PdZJZZPTLBP83vZGHfJEDuWBt8EPXMpy9aM7KEEE+oSWR7T2i7lfrgJMdaox8WSg==}
     engines: {node: '>= 4.7.0'}
 
   tailwindcss@4.3.5:
@@ -1254,7 +1254,7 @@ snapshots:
       client-only: 0.0.1
       react: 19.3.1
 
-  swiper@12.2.0: {}
+  swiper@14.5.0: {}
 
   tailwindcss@4.3.5: {}
 
